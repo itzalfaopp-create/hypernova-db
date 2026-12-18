@@ -1,5 +1,6 @@
 {
   "otherNameColor": "#FFFFFF",
+  "otherGlow": false,
   "hideNonGroupNicks": false,
   "hideNonGroupInTab": true,
   "onlyGroupsInLocator": false,
@@ -7,6 +8,7 @@
   "groups": [
     {
       "name": "Team",
+      "glow": true,
       "players": [
         "Hypernovaaaa",
         "termnial2321",
@@ -104,6 +106,7 @@
     },
     {
       "name": "Current",
+      "glow": true,
       "players": [],
       "style": {
         "enabled": true,
@@ -119,6 +122,7 @@
     },
     {
       "name": "Special",
+      "glow": true,
       "players": [
         "EmpressEchoo",
         "EmperorAlfaa",
@@ -143,6 +147,7 @@
     },
     {
       "name": "Friends",
+      "glow": true,
       "players": [
         "fdzxegoated",
         "kerenge",
@@ -164,6 +169,7 @@
     },
     {
       "name": "KOS",
+      "glow": true,
       "players": [
         "EricTheJJ",
         "Ayyan_King15",
@@ -171,7 +177,8 @@
         "ColdixCookie",
         "shayanxbula",
         "EmPire098",
-        "Dark_spidery"
+        "Dark_spidery",
+        "Mr__Galaxy_"
       ],
       "style": {
         "enabled": true,
@@ -187,6 +194,7 @@
     },
     {
       "name": "Avernus",
+      "glow": true,
       "players": [
         "sit451",
         "GlacierWarden",
