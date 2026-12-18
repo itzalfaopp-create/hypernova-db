@@ -1,7 +1,7 @@
 {
-  "otherNameColor": "#55FFFF",
+  "otherNameColor": "#FFFFFF",
   "hideNonGroupNicks": false,
-  "hideNonGroupInTab": false,
+  "hideNonGroupInTab": true,
   "onlyGroupsInLocator": false,
   "keepTeamPrefixes": true,
   "groups": [
@@ -104,13 +104,7 @@
     },
     {
       "name": "Current",
-      "players": [
-        "AGamerz09",
-        "MaxDa__",
-        "Moonlit_Knight29",
-        "BACHIDA",
-        "Dadda_playz"
-      ],
+      "players": [],
       "style": {
         "enabled": true,
         "mode": "SOLID",
@@ -177,7 +171,6 @@
         "ColdixCookie",
         "shayanxbula",
         "EmPire098",
-        "Caxaz",
         "Dark_spidery"
       ],
       "style": {
