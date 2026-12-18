@@ -1,5 +1,6 @@
 {
   "otherNameColor": "#FFFFFF",
+  "otherBold": true,
   "otherGlow": false,
   "hideNonGroupNicks": false,
   "hideNonGroupInTab": true,
@@ -179,7 +180,8 @@
         "EmPire098",
         "Dark_spidery",
         "Mr__Galaxy_",
-        "Warfarexd"
+        "Warfarexd",
+        "LegenFishy"
       ],
       "style": {
         "enabled": true,
