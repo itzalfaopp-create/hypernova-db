@@ -112,7 +112,9 @@
     {
       "name": "Current",
       "glow": true,
-      "players": [],
+      "players": [
+        "Mr__Galaxy_"
+      ],
       "style": {
         "enabled": true,
         "mode": "SOLID",
@@ -176,17 +178,14 @@
       "name": "KOS",
       "glow": true,
       "players": [
-        "EricTheJJ",
         "Ayyan_King15",
         "Satoru_",
         "ColdixCookie",
         "shayanxbula",
         "EmPire098",
         "Dark_spidery",
-        "Mr__Galaxy_",
         "Warfarexd",
         "LegenFishy",
-        "SG_GameRz77",
         "Azmain_op",
         "ItzDaisyXD",
         "2025k",
